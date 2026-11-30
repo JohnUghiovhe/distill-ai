@@ -1,5 +1,4 @@
 # Environment variables
-.env
 .env.*.local
 
 # Build output and logs
@@ -18,3 +17,4 @@ plan.md
 deploy-plan.md
 learning.md
 branch_structure.json
+config.bat
